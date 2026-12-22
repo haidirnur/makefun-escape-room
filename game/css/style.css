@@ -1,0 +1,50 @@
+/* The Tidal Clock Room — page shell. The game itself is one 1280x720
+   canvas, scaled to fit the window while keeping its aspect ratio. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0a1418 radial-gradient(ellipse at 50% 38%, #16303a 0%, #0a1418 72%);
+  font-family: Georgia, "Times New Roman", serif;
+  overflow: hidden;
+}
+
+#stage {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+#game {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  display: block;
+  border-radius: 6px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(201, 164, 92, 0.35);
+  background: #162c2e;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#fallback {
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  max-width: 760px;
+  margin: 0;
+  padding: 6px 14px;
+  color: rgba(232, 220, 192, 0.0);
+  font-size: 14px;
+  text-align: center;
+  pointer-events: none;
+}
